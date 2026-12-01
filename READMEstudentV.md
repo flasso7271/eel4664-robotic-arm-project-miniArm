@@ -1,4 +1,4 @@
-#This is the file listing the links to the folder of videos for our project
+# This is the file listing the links to the folder of videos for our project
 
 Folder containing videos: https://drive.google.com/drive/folders/18ONE6EYioJ_WlfY0QBD9JfUimei2yfSG?usp=drive_link
 
